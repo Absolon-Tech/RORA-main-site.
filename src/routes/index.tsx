@@ -134,7 +134,7 @@ function Home() {
 
           <div className="mx-auto flex min-h-[92svh] max-w-[1400px] flex-col justify-end px-6 pb-16 text-ivory md:min-h-screen md:px-12 md:pb-24">
             <div className="fade-up max-w-3xl">
-              <p className="label-caps text-cerulean">Pre-launch — Autumn 2026</p>
+              <p className="label-caps text-dusty-rose">Pre-launch — Autumn 2026</p>
               <h1 className="mt-6 text-[2.75rem] leading-[1.02] md:text-6xl lg:text-7xl">
                 An elevated take on power dressing.
               </h1>
@@ -160,7 +160,7 @@ function Home() {
           className="border-b border-border"
           style={{
             background:
-              "linear-gradient(135deg, var(--cerulean) 0%, color-mix(in oklab, var(--cerulean) 65%, var(--ivory) 35%) 100%)",
+              "linear-gradient(135deg, var(--dusty-rose) 0%, color-mix(in oklab, var(--dusty-rose) 65%, var(--ivory) 35%) 100%)",
           }}
         >
           <div className="mx-auto max-w-[1400px] px-6 py-20 text-center md:px-12 md:py-28">
@@ -243,7 +243,7 @@ function Home() {
                 </div>
                 <div className="mt-4 flex items-center gap-2">
                   <span
-                    className="inline-block h-1.5 w-1.5 rounded-full bg-cerulean"
+                    className="inline-block h-1.5 w-1.5 rounded-full bg-dusty-rose"
                     aria-hidden="true"
                   />
                   <p className="label-caps">{o.label}</p>
@@ -272,7 +272,7 @@ function Home() {
           />
           <div className="mx-auto max-w-[1400px] px-6 py-28 text-ivory md:px-12 md:py-40">
             <div className="max-w-lg">
-              <p className="label-caps text-cerulean">The house</p>
+              <p className="label-caps text-dusty-rose">The house</p>
               <h2 className="mt-6 text-3xl leading-tight md:text-5xl">
                 Clothes with a spine, worn softly.
               </h2>
@@ -295,7 +295,7 @@ function Home() {
             <div className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
               {values.map((v) => (
                 <div key={v.label}>
-                  <v.Icon className="h-7 w-7 text-cerulean" />
+                  <v.Icon className="h-7 w-7 text-dusty-rose" />
                   <p className="label-caps mt-5">{v.label}</p>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                     {v.copy}
@@ -312,7 +312,7 @@ function Home() {
             <div className="grid gap-10 md:grid-cols-2 md:items-end">
               <div>
                 <span className="rule-sceptre" aria-hidden="true" />
-                <p className="label-caps mt-6 text-cerulean">Pre-launch</p>
+                <p className="label-caps mt-6 text-dusty-rose">Pre-launch</p>
                 <h2 className="mt-5 text-3xl leading-tight md:text-5xl">
                   Be first through the door.
                 </h2>
@@ -329,7 +329,7 @@ function Home() {
                   type="email"
                   required
                   placeholder="Email address"
-                  className="w-full border-b border-current bg-transparent pb-3 text-sm outline-none transition-colors placeholder:opacity-60 focus:border-cerulean"
+                  className="w-full border-b border-current bg-transparent pb-3 text-sm outline-none transition-colors placeholder:opacity-60 focus:border-dusty-rose"
                 />
                 <button type="submit" className="btn-sceptre whitespace-nowrap">
                   Notify me
@@ -344,7 +344,7 @@ function Home() {
           data-nav-tone="light"
           style={{
             background:
-              "linear-gradient(315deg, var(--cerulean) 0%, color-mix(in oklab, var(--cerulean) 65%, var(--ivory) 35%) 100%)",
+              "linear-gradient(315deg, var(--dusty-rose) 0%, color-mix(in oklab, var(--dusty-rose) 65%, var(--ivory) 35%) 100%)",
           }}
         >
           <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-12 md:py-28">

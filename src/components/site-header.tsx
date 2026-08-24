@@ -78,8 +78,8 @@ export function SiteHeader({ startTone = "light" }: { startTone?: "light" | "dar
             <Link
               key={item.to}
               to={item.to}
-              className="label-caps link-underline transition-colors hover:text-cerulean"
-              activeProps={{ className: "text-cerulean opacity-100" }}
+              className="label-caps link-underline transition-colors hover:text-dusty-rose"
+              activeProps={{ className: "text-dusty-rose opacity-100" }}
               inactiveProps={{ className: "opacity-75" }}
             >
               {item.label}
@@ -102,14 +102,14 @@ export function SiteHeader({ startTone = "light" }: { startTone?: "light" | "dar
           <Link
             to="/cart"
             aria-label="View cart"
-            className="hidden text-cerulean opacity-100 transition-opacity hover:opacity-70 md:inline-flex"
+            className="hidden text-dusty-rose opacity-100 transition-opacity hover:opacity-70 md:inline-flex"
           >
             <ShoppingCart className="size-[18px]" strokeWidth={1.75} />
           </Link>
           <button
             onClick={openCart}
             aria-label={`Open bag, ${count} item${count === 1 ? "" : "s"}`}
-            className="relative inline-flex text-cerulean opacity-100 transition-opacity hover:opacity-70"
+            className="relative inline-flex text-dusty-rose opacity-100 transition-opacity hover:opacity-70"
           >
             <ShoppingBag className="size-[18px]" strokeWidth={1.75} />
             {count > 0 && (
