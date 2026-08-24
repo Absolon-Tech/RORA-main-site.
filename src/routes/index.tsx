@@ -5,7 +5,7 @@ import { Leaf, Ruler, Package, MessageCircle } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { products, formatPrice } from "@/lib/products";
-import heroBg from "@/assets/hero-bg.jpg";
+import heroBg from "@/assets/hero-newbg.jpg";
 import section5Bg from "@/assets/section-5.jpg";
 import occasionDesk from "@/assets/occasion-desk.jpg";
 import occasionDinner from "@/assets/occasion-dinner.jpg";
@@ -119,10 +119,10 @@ function Home() {
         >
           <img
             src={heroBg}
-            alt="Three women in tailored blazers — burgundy, cream pinstripe, and black — posed together against a yellow wall"
-            width={1920}
-            height={2558}
-            className="absolute inset-0 -z-10 h-full w-full object-cover object-[70%_center]"
+            alt="Three women in tailored suits — burgundy waistcoat, grey blazer, and white double-breasted — walking together on a tennis court"
+            width={2200}
+            height={1380}
+            className="absolute inset-0 -z-10 h-full w-full object-cover object-center"
           />
           <div
             className="absolute inset-0 -z-10"
