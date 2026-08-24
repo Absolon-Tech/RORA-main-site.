@@ -8,7 +8,7 @@
  * RORA design system — 5-color system:
  * Soft Ivory (neutral base), Potting Soil (dark/depth), Java Brown (text),
  * Sceptre Red (signature/primary — headings, buttons, brand accents),
- * Cerulean Blue (accent — links, icons, minimal highlight elements).
+ * Sage Green (accent — links, icons, minimal highlight elements).
  * Base colors are exact brand hex; derived tones use color-mix(in oklab, ...).
  * Never hardcode color utilities in components — go through these tokens.
  */
@@ -43,7 +43,7 @@
   --color-soil: var(--soil);
   --color-java: var(--java);
   --color-sceptre: var(--sceptre);
-  --color-cerulean: var(--cerulean);
+  --color-sage-green: var(--sage-green);
   --font-display: "Bodoni Moda", "Marcellus", Georgia, serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
@@ -60,8 +60,8 @@
   --java: #231815;
   /* Sceptre Red #4D0E12 — signature/primary, headings & buttons */
   --sceptre: #4d0e12;
-  /* Cerulean Blue #A5BCD6 — accent: links, icons, minimal highlights */
-  --cerulean: #a5bcd6;
+  /* Sage Green #A9B388 — accent: links, icons, minimal highlights */
+  --sage-green: #a9b388;
 
   --background: var(--ivory);
   --foreground: var(--java);
@@ -75,13 +75,13 @@
   --secondary-foreground: var(--java);
   --muted: var(--sand);
   --muted-foreground: color-mix(in oklab, var(--java) 62%, transparent);
-  --accent: var(--cerulean);
+  --accent: var(--sage-green);
   --accent-foreground: var(--java);
   --destructive: var(--sceptre);
   --destructive-foreground: var(--ivory);
   --border: color-mix(in oklab, var(--java) 16%, transparent);
   --input: color-mix(in oklab, var(--java) 22%, transparent);
-  --ring: var(--cerulean);
+  --ring: var(--sage-green);
 }
 
 
@@ -121,8 +121,8 @@
   font-weight: 400;
 }
 
-/* Cerulean Blue underline — links get the accent color, not the surrounding text tone.
-   Override --link-underline-color locally for links that sit on a Cerulean background. */
+/* Sage Green underline — links get the accent color, not the surrounding text tone.
+   Override --link-underline-color locally for links that sit on a Sage Green background. */
 @utility link-underline {
   position: relative;
   &::after {
@@ -132,7 +132,7 @@
     bottom: -0.25rem;
     height: 1px;
     width: 100%;
-    background: var(--link-underline-color, var(--cerulean));
+    background: var(--link-underline-color, var(--sage-green));
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
